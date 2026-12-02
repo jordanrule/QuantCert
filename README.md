@@ -156,3 +156,7 @@ Sequential note: `pipelined_rom_mac` is checked by Yosys `sat -seq 4` (bounded, 
 ## What this does not cover
 
 Not tape-out sign-off. Timing closure, CDC, real memories, power, physical design, DFT, foundry rules, the Verilog printer and Yosys themselves, and accuracy on real datasets depend on PDKs, layout, or data outside the RTL semantics, so they are checked empirically by the usual tools. Within QuantCert: one clock, synchronous reset, ReLU/affine layers only (no convolutions or framework import), and error bounds that are interval-based and can be loose. Use proven widths and latencies as inputs to that flow, and the emitted RTL as the reference for equivalence checking the synthesized netlist.
+
+## Acknowledgments
+
+QuantCert's compositional approach to circuit semantics and correctness was inspired in part by Conal Elliott's *Timely Computation*. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
