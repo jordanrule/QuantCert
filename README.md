@@ -159,4 +159,4 @@ Not tape-out sign-off. Timing closure, CDC, real memories, power, physical desig
 
 ## Acknowledgments
 
-QuantCert's compositional approach to circuit semantics and correctness was inspired in part by Conal Elliott's *Timely Computation*. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+With appreciation to [Conal Elliott](https://github.com/conal) for *[Timely Computation](https://conal.net/papers/timely-computation/)*, which inspired aspects of QuantCert's compositional approach to circuit semantics and correctness.
